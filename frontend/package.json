@@ -1,0 +1,27 @@
+{
+  "name": "chwiti-web-frontend",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-node": "^5.2.12",
+    "@sveltejs/kit": "^2.21.3",
+    "@sveltejs/vite-plugin-svelte": "^5.0.3",
+    "@tailwindcss/vite": "^4.3.0",
+    "@types/howler": "^2.2.13",
+    "svelte": "^5.28.2",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  },
+  "type": "module",
+  "dependencies": {
+    "@directus/sdk": "^21.3.0",
+    "howler": "^2.2.4",
+    "swiper": "^12.2.0"
+  }
+}

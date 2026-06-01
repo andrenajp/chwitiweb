@@ -1,4 +1,5 @@
 <script lang="ts">
+  import '../app.css';
   import SiteHeader from '$lib/components/SiteHeader.svelte';
   import SiteFooter from '$lib/components/SiteFooter.svelte';
   import RadioPlayer from '$lib/components/RadioPlayer.svelte';

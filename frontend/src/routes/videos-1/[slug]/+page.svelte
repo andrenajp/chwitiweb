@@ -16,6 +16,11 @@
 <svelte:head>
   <title>{video.titre} — Chwitiweb</title>
   <meta name="description" content={video.description || video.titre} />
+  <meta property="og:title" content={video.titre} />
+  <meta property="og:description" content={video.description || video.titre} />
+  <meta property="og:type" content="video.other" />
+  <meta property="og:url" content="https://chwitiweb.com/videos-1/{video.slug}" />
+  <link rel="canonical" href="https://chwitiweb.com/videos-1/{video.slug}" />
 </svelte:head>
 
 <div class="max-w-5xl mx-auto px-4 py-8">

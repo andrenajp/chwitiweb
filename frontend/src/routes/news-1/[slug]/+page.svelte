@@ -11,6 +11,16 @@
   <title>{article ? article.titre : 'Article non trouvé'} — Chwitiweb</title>
   {#if article?.meta_description}
     <meta name="description" content={article.meta_description} />
+    <meta property="og:description" content={article.meta_description} />
+  {/if}
+  {#if article?.image}
+    <meta property="og:image" content={getDirectusAssetUrl(article.image, 1200, 630)} />
+  {/if}
+  {#if article}
+    <meta property="og:title" content={article.titre} />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://chwitiweb.com/news-1/{article.slug}" />
+    <link rel="canonical" href="https://chwitiweb.com/news-1/{article.slug}" />
   {/if}
 </svelte:head>
 

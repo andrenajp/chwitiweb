@@ -12,6 +12,14 @@
 
 <svelte:head>
   <title>{album.titre} — Chwitiweb</title>
+  {#if album.description}
+    <meta name="description" content={album.description} />
+    <meta property="og:description" content={album.description} />
+  {/if}
+  <meta property="og:title" content={album.titre} />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://chwitiweb.com/photos-1/{album.slug}" />
+  <link rel="canonical" href="https://chwitiweb.com/photos-1/{album.slug}" />
 </svelte:head>
 
 <div class="max-w-7xl mx-auto px-4 py-8">

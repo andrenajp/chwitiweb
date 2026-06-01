@@ -2,6 +2,7 @@
   import NavMenu from './NavMenu.svelte';
   import MobileMenu from './MobileMenu.svelte';
   import SocialLinks from './SocialLinks.svelte';
+  import SearchForm from './SearchForm.svelte';
   import { currentSong } from '$lib/stores/radio';
 
   let mobileMenuOpen = $state(false);
@@ -41,12 +42,7 @@
           <span>Espace membre</span>
         </a>
 
-        <button
-          class="text-text-primary hover:text-yellow transition-colors duration-200 p-2"
-          aria-label="Rechercher"
-        >
-          <i class="fas fa-magnifying-glass"></i>
-        </button>
+        <SearchForm />
 
         <button
           onclick={toggleMobileMenu}

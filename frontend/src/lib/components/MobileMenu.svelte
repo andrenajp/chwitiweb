@@ -1,10 +1,21 @@
 <script lang="ts">
+  import { goto } from '$app/navigation';
+
   interface Props {
     isOpen: boolean;
     onClose: () => void;
   }
 
   let { isOpen, onClose }: Props = $props();
+  let mobileQuery = $state('');
+
+  function handleMobileSearch(e: SubmitEvent) {
+    e.preventDefault();
+    const term = mobileQuery.trim();
+    if (!term) return;
+    onClose();
+    goto(`/recherche/${encodeURIComponent(term)}`);
+  }
 
   const menuItems = [
     { label: 'Accueil', href: '/' },
@@ -53,6 +64,25 @@
   </div>
 
   <nav class="py-4">
+    <div class="px-6 pb-4">
+      <form onsubmit={handleMobileSearch} class="flex items-center gap-2">
+        <input
+          type="text"
+          bind:value={mobileQuery}
+          placeholder="Rechercher..."
+          class="flex-1 bg-bg-input border border-border rounded px-3 py-2 text-sm text-text-primary
+                 placeholder:text-text-muted focus:outline-none focus:border-green-light transition-colors"
+        />
+        <button
+          type="submit"
+          class="bg-green-primary hover:bg-green-light text-white px-3 py-2 rounded text-sm
+                 font-heading font-semibold uppercase transition-colors duration-200"
+        >
+          <i class="fas fa-search"></i>
+        </button>
+      </form>
+    </div>
+
     {#each menuItems as item}
       <a
         href={item.href}

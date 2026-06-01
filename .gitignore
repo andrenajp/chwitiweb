@@ -5,3 +5,8 @@ node_modules
 .svelte-kit
 build
 .vite
+.DS_Store
+directus/uploads/
+pgdata/
+redisdata/
+site

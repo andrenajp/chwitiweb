@@ -1,0 +1,16 @@
+{
+  "name": "Chwitiweb - Webradio 100% Reggae",
+  "short_name": "Chwitiweb",
+  "description": "Webradio libre internationale aux couleurs 100% reggae. Diffusion 24h/24 et 7j/7.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#040504",
+  "theme_color": "#1f6b06",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}
